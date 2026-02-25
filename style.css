@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  height: 200vh;
+  font-family: Arial;
+  background: linear-gradient(#111, #333);
+  color: white;
+}
+
+.Nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(73, 131, 27, 0.4);
+  backdrop-filter: blur(10px);
+
+  transition: transform 0.3s ease;
+}
+
+
+.Logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.Links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.Btn {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.Content {
+  margin-top: 120px;
+  text-align: center;
+  font-size: 24px;
+}
